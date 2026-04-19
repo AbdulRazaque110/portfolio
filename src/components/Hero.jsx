@@ -42,7 +42,7 @@ const Hero = () => {
         transition={{ duration: 0.5, delay: 0.3 }}
         className="text-lg text-slate-300 max-w-2xl mb-12"
       >
-        Hi, I'm <strong className="text-slate-200 font-medium">Abdul Razaque</strong>, a Computer Science student and AI developer passionate about building real-world solutions using Artificial Intelligence, Web Technologies, and Automation systems.
+        Hi, I'm <strong className="text-slate-200 font-medium">Abdul Razaque</strong>, a Computer Science graduate and AI developer passionate about building real-world solutions using Artificial Intelligence, Web Technologies, and Automation systems.
       </motion.p>
 
       <motion.div 
