@@ -20,7 +20,7 @@ const About = () => {
           
           <div className="space-y-4 text-slate-300 leading-relaxed font-light">
             <p>
-              I am a Computer Science student at Sukkur IBA University with strong expertise in Artificial Intelligence, Machine Learning, and Full-Stack Web Development. I specialize in developing intelligent software solutions that solve real-world problems, including AI chatbots, automation systems, and scalable web applications.
+              I am a Computer Science graduate from Sukkur IBA University with strong expertise in Artificial Intelligence, Machine Learning, and Full-Stack Web Development. I specialize in developing intelligent software solutions that solve real-world problems, including AI chatbots, automation systems, and scalable web applications.
             </p>
             <p>
               With experience as an AI/ML Intern at the Excise, Taxation & Narcotics Control Department Sindh, I have worked on government-level AI systems to improve citizen services and data accessibility. I combine technical skills with leadership experience as a Coordinator of the Computer Science Society.
