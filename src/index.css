@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --color-slate-900: #0f172a;
+  --color-slate-950: #020617;
+  --color-cyan-400: #22d3ee;
+  --color-cyan-500: #06b6d4;
+  --color-purple-500: #a855f7;
+  --color-purple-600: #9333ea;
+  --color-blue-500: #3b82f6;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100 font-sans antialiased;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Glassmorphism utility classes */
+@utility glass {
+  background-color: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+@utility glass-panel {
+  background: linear-gradient(135deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.01) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255,255,255,0.1);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+@utility glow {
+  box-shadow: 0 0 15px rgba(34, 211, 238, 0.5); /* cyan glow */
+}
+
+@utility glow-purple {
+  box-shadow: 0 0 15px rgba(168, 85, 247, 0.5); /* purple glow */
+}
+
+@utility text-glow {
+  text-shadow: 0 0 10px rgba(34, 211, 238, 0.5);
+}
